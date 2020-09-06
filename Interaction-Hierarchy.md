@@ -1,1 +1,1 @@
-![Diagram go here](/docs/Playform - Interaction Hierarchy.png)
+![Diagram go here](docs/Playform - Interaction Hierarchy.png)
